@@ -1,10 +1,2 @@
-#include "two_sum.h"
-#include <print>
-
-int main() {
-    std::println("START");
-    Solution::twoSumTest();
-    std::println("END");
-    return 0;
-}
-
+#define CATCH_CONFIG_MAIN
+#include "catch.hpp"

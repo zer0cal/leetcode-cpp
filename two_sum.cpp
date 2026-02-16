@@ -1,7 +1,6 @@
 #include "two_sum.h"
-#include <cassert>
-#include <print>
 #include <vector>
+#include "catch.hpp"
 
 std::vector<int> Solution::twoSum(std::vector<int>& nums, int target) {
     auto len = (int)nums.size();
@@ -13,29 +12,26 @@ std::vector<int> Solution::twoSum(std::vector<int>& nums, int target) {
     return {};
 }
 
-void Solution::twoSumTest() { 
-    std::println("Two sum test");
+TEST_CASE("Two Sum 1") {
     auto solution = Solution();
-    {
-        std::vector<int> nums = {2,7,11,15};
-        std::vector<int> expected = {0,1};
-        std::vector<int> result = solution.twoSum(nums, 9);  
-        std::println("result {}, expected {}", result, expected);
-        assert(result == expected);
-    }
-    {
-        std::vector<int> nums = {3,2,4};
-        std::vector<int> expected = {1,2};
-        std::vector<int> result = solution.twoSum(nums, 6);  
-        std::println("result {}, expected {}", result, expected);
-        assert(result == expected);
-    }
-    {
-        std::vector<int> nums = {3,3};
-        std::vector<int> expected = {0,1};
-        std::vector<int> result = solution.twoSum(nums, 6);  
-        std::println("result {}, expected {}", result, expected);
-        assert(result == expected);
-    }
+    std::vector<int> input = {2,7,11,15};
+    std::vector<int> expected = {0,1};
+    std::vector<int> result = solution.twoSum(input, 9);  
+    REQUIRE(result == expected);
 }
 
+TEST_CASE("Two Sum 2") {
+    auto solution = Solution();
+    std::vector<int> input = {3,2,4};
+    std::vector<int> expected = {1,2};
+    std::vector<int> result = solution.twoSum(input, 6);  
+    REQUIRE(result == expected);
+}
+
+TEST_CASE("Two Sum 3") {
+    auto solution = Solution();
+    std::vector<int> input = {3,3};
+    std::vector<int> expected = {0,1};
+    std::vector<int> result = solution.twoSum(input, 6);  
+    REQUIRE(result == expected);
+}

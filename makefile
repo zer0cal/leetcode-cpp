@@ -16,6 +16,7 @@ FLAGS += -DUNITY_SUPPORT_64 -DUNITY_OUTPUT_COLOR
 
 SOURCES  = main.cpp
 SOURCES += two_sum.cpp
+SOURCES += add_two_numbers.cpp
 
 main: ./*.cpp
 	@echo Compiling $@

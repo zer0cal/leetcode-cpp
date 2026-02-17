@@ -42,3 +42,6 @@
 
 # Zig cache
 .zig-cache
+
+# Visual Studio
+.vs

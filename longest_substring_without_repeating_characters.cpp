@@ -2,9 +2,6 @@
 #include <string>
 #include "catch.hpp"
 
-// abcabcabc
-// abb
-// aab
 int Solution::lengthOfLongestSubstring(std::string s) {
     if (s.length() == 0) return 0;
     int result = 1;
